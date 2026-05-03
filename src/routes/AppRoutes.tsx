@@ -1,0 +1,42 @@
+// File: AppRoutes.tsx
+// Purpose: Declarative route table with lazy-loaded pages and a Suspense fallback.
+import { lazy, Suspense } from "react";
+import { Route, Routes } from "react-router-dom";
+
+// Lazy load every page — keeps the initial bundle minimal.
+const Home = lazy(() => import("@/pages/Home"));
+const Services = lazy(() => import("@/pages/Services"));
+const Products = lazy(() => import("@/pages/Products"));
+const Research = lazy(() => import("@/pages/Research"));
+const Resources = lazy(() => import("@/pages/Resources"));
+const Onboarding = lazy(() => import("@/pages/Onboarding"));
+const About = lazy(() => import("@/pages/About"));
+const Contact = lazy(() => import("@/pages/Contact"));
+const Blog = lazy(() => import("@/pages/Blog"));
+const Legal = lazy(() => import("@/pages/Legal"));
+const NotFound = lazy(() => import("@/pages/NotFound"));
+
+const Fallback = () => (
+  <div className="grid min-h-screen place-items-center bg-background">
+    <div className="h-8 w-8 animate-spin rounded-full border-2 border-border border-t-accent" />
+  </div>
+);
+
+export const AppRoutes = () => (
+  <Suspense fallback={<Fallback />}>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/services" element={<Services />} />
+      <Route path="/products" element={<Products />} />
+      <Route path="/research" element={<Research />} />
+      <Route path="/resources" element={<Resources />} />
+      <Route path="/onboarding" element={<Onboarding />} />
+      <Route path="/about" element={<About />} />
+      <Route path="/contact" element={<Contact />} />
+      <Route path="/blog" element={<Blog />} />
+      <Route path="/legal" element={<Legal />} />
+      {/* Catch-all 404 */}
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+  </Suspense>
+);
