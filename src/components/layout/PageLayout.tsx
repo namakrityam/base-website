@@ -4,6 +4,7 @@ import { ReactNode } from "react";
 import { motion } from "framer-motion";
 import { Navbar } from "./Navbar";
 import { Footer } from "./Footer";
+import { CallButton } from "./CallButton";
 
 export const PageLayout = ({ children }: { children: ReactNode }) => (
   <div className="flex min-h-screen flex-col bg-background">
@@ -16,6 +17,7 @@ export const PageLayout = ({ children }: { children: ReactNode }) => (
     >
       {children}
     </motion.main>
+    <CallButton />
     <Footer />
   </div>
 );

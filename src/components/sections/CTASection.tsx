@@ -7,7 +7,7 @@ import { Button } from "@/components/common/Button";
 export const CTASection = () => (
   <section className="section">
     <div className="container-page">
-      <div className="overflow-hidden rounded-3xl bg-surface-dark p-10 text-center text-surface-dark-foreground md:p-16">
+      <div className="overflow-hidden rounded-2xl bg-surface-dark p-10 text-center text-surface-dark-foreground md:p-16">
         <h2 className="font-display text-3xl md:text-5xl">Start building with Nama Krityam</h2>
         <p className="mx-auto mt-4 max-w-xl text-white/60">
           Spin up a workspace in minutes. No credit card required.
