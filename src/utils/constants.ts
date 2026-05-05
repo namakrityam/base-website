@@ -8,9 +8,9 @@ import {
 } from "lucide-react";
 
 export const BRAND = {
-  name: "Nama Krityam",
+  name: "NAMA Krityam",
   short: "NK",
-  tagline: "Engineering the next internet.",
+  tagline: "Premium Software Development & AI Laboratory.",
 };
 
 export const NAV_LINKS = [
