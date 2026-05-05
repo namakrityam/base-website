@@ -20,7 +20,7 @@ export const HeroSection = () => (
         </motion.h1>
 
         <motion.p variants={fadeUp} className="mx-auto mt-6 max-w-sm md:max-w-2xl text-base md:text-xl text-gray-600 leading-relaxed md:leading-relaxed">
-          The ultimate platform for software development teams. Build, deploy, and scale security, AI, web, and infrastructure all under one roof.
+          An elite software development laboratory engineering the next generation of secure-by-design systems and deterministic AI logic. High-fidelity code, built for performance.
         </motion.p>
 
         <motion.div variants={fadeUp} className="mt-10 mb-12 md:mb-0 flex flex-row items-center justify-center gap-2 md:gap-4 px-2 md:px-0">

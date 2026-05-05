@@ -319,9 +319,9 @@ const Home = () => {
                   img: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
                 }
               ].map((item, i) => (
-                <Link 
-                  to="/services" 
-                  key={i} 
+                <Link
+                  to="/services"
+                  key={i}
                   className="min-w-[85vw] lg:min-w-0 snap-center rounded-xl md:rounded-2xl border border-white/10 bg-white overflow-hidden text-left hover:border-white/20 transition-all duration-500 flex flex-col group shadow-lg hover:shadow-2xl hover:-translate-y-1"
                 >
                   <div className="h-48 md:h-40 w-full overflow-hidden">
@@ -564,7 +564,7 @@ const Home = () => {
                   <span className="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse" />
                   <span className="text-[10px] font-black uppercase tracking-[0.3em] text-gray-400">Initiate Collaboration</span>
                 </div>
-                
+
                 <h2 className="text-4xl md:text-7xl font-display font-semibold tracking-tighter text-white leading-tight">
                   Start Your <span className="text-gray-500 italic">Project</span>
                 </h2>
@@ -574,8 +574,8 @@ const Home = () => {
                 </p>
 
                 <div className="pt-4 md:pt-8 flex justify-center">
-                  <Link 
-                    to="/onboarding" 
+                  <Link
+                    to="/onboarding"
                     className="w-fit px-8 md:px-10 py-4 bg-white text-black rounded-full font-black text-base md:text-lg hover:bg-gray-100 transition-all shadow-[0_20px_40px_-15px_rgba(255,255,255,0.2)] flex items-center justify-center gap-3 group"
                   >
                     Get Started <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
