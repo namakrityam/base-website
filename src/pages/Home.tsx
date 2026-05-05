@@ -299,23 +299,23 @@ const Home = () => {
             <div className="mt-16 flex lg:grid lg:grid-cols-4 gap-6 overflow-x-auto lg:overflow-x-visible pb-8 lg:pb-0 snap-x snap-mandatory scrollbar-hide px-4 lg:px-0 -mx-4 lg:mx-0">
               {[
                 {
-                  title: "Programming with AI",
-                  icon: Terminal,
+                  title: "AI Architecture & Logic",
+                  icon: Brain,
                   img: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800"
                 },
                 {
-                  title: "Secure Data Architecture",
-                  icon: Layout,
+                  title: "Distributed Cloud Systems",
+                  icon: Database,
                   img: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800"
                 },
                 {
-                  title: "Mobile App Scaling",
-                  icon: Play,
+                  title: "Precision Web Engineering",
+                  icon: Code2,
                   img: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800"
                 },
                 {
-                  title: "Zero Trust Systems",
-                  icon: CheckCircle2,
+                  title: "Cyber-Security Protocols",
+                  icon: ShieldCheck,
                   img: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
                 }
               ].map((item, i) => (
