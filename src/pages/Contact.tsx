@@ -76,8 +76,8 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-1">General Inquiries</p>
-                      <a href={`mailto:${import.meta.env.VITE_CONTACT_EMAIL || "hello@namakrityam.com"}`} className="text-xl font-display font-semibold hover:text-white/70 transition-colors">
-                        {import.meta.env.VITE_CONTACT_EMAIL || "hello@namakrityam.com"}
+                      <a href={`mailto:${import.meta.env.VITE_CONTACT_EMAIL || "namakrityam@gmail.com"}`} className="text-xl font-display font-semibold hover:text-white/70 transition-colors">
+                        {import.meta.env.VITE_CONTACT_EMAIL || "namakrityam@gmail.com"}
                       </a>
                     </div>
                   </div>
@@ -89,7 +89,7 @@ const Contact = () => {
                     <div>
                       <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-1">Laboratory HQ</p>
                       <p className="text-xl font-display font-semibold leading-tight">
-                        123 Tech District, <br />Innovation City
+                        Meerut City <br />Uttar Pradesh
                       </p>
                     </div>
                   </div>

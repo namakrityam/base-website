@@ -88,8 +88,8 @@ const Home = () => {
     },
     {
       title: "Security",
-      heading: "Cyber Security & Zero Trust",
-      desc: "Protect your digital assets with enterprise-grade security protocols. We implement Zero Trust architecture, end-to-end encryption, and automated threat detection to ensure your systems remain impenetrable.",
+      heading: "Cyber Security & Threat Detection",
+      desc: "Protect your digital assets with enterprise-grade security protocols. We implement secure architecture, end-to-end encryption, and automated threat detection to ensure your systems remain impenetrable.",
       content: (
         <div className="space-y-4">
           <div className="p-6 bg-gray-900 rounded-2xl border border-white/10 relative overflow-hidden group">
@@ -161,7 +161,7 @@ const Home = () => {
       specs: ["Model-Agnostic", "Real-time Eval"]
     },
     {
-      title: "Zero-Trust Foundations",
+      title: "Secure Architecture",
       desc: "Security isn't a feature; it's our DNA. Every module is architected for maximum resilience against modern threat vectors.",
       icon: <ShieldCheck className="w-7 h-7" />,
       tag: "SECURITY",
@@ -199,7 +199,7 @@ const Home = () => {
         <section className="py-20 md:py-32 relative overflow-hidden bg-black">
           <div className="container-page">
             <div className="text-center mb-8 md:mb-16">
-              <h2 className="font-display text-3xl md:text-6xl font-semibold tracking-tight">Why Choose Nama Krityam</h2>
+              <h2 className="font-display text-3xl md:text-6xl font-semibold tracking-tight">Why Choose NAMA Krityam</h2>
               <p className="mt-4 text-gray-400 text-sm md:text-lg max-w-sm md:max-w-none mx-auto">Leading Software Development, AI, and Cyber Security Solutions.</p>
             </div>
 
