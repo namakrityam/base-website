@@ -16,7 +16,7 @@ export const CallButton = () => {
     <AnimatePresence>
       {isVisible && (
         <motion.a
-          href={`tel:+${phoneNumber}`}
+          href={`tel:${phoneNumber}`}
           initial={{ opacity: 0, scale: 0, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0, y: 20 }}
