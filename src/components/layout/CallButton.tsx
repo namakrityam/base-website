@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 
 export const CallButton = () => {
   const [isVisible, setIsVisible] = useState(false);
-  const phoneNumber = import.meta.env.VITE_WHATSAPP_NUMBER || "917300300481";
+  const phoneNumber = import.meta.env.VITE_WHATSAPP_NUMBER || "9068497523";
 
   useEffect(() => {
     // Show button after a short delay for a nice entry effect
